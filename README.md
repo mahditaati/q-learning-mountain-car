@@ -58,3 +58,7 @@ agent playing.
 
 - `q_learning_mountain_car.ipynb`: agent, experiments, plots and answers
 - `images/`: plots used in this README
+
+## License
+
+MIT, see `LICENSE`.
